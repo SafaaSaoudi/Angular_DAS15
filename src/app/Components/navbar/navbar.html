@@ -1,0 +1,8 @@
+
+<nav class="navbar">
+  <!-- @for : contrôle de flux natif pour parcourir le menu -->
+  @for (item of listItems; track item.name) {
+    <!-- [class.active] : class binding ; (click) : event binding -->
+    <a>{{ item.name }}</a>
+  }
+</nav>
