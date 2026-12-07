@@ -19,6 +19,6 @@ export class Navbar {
     { name: 'Conferences', link: '/confs' },
     { name: 'Friends', link: '/friends' },
     { name: 'Notifications', link: '/notif' },
-    { name: 'Admin', link: '/logout' },
+    { name: 'Admin', link: '/admin' },
   ];
 }

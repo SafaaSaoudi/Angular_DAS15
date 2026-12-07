@@ -14,7 +14,8 @@ export const routes: Routes = [
     {path:'confs', component:ConferencesList,
         children:[{path:'inscription/:id', component:Inscription},]
     },
-    
+    {path:'admin', 
+        loadComponent:()=> import('./Components/add-conf/add-conf').then(m=>m.AddConf)},
     {path:'**', component:Errorpage}
 
 ];

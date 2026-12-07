@@ -14,6 +14,7 @@ export class Inscription {
   id= input.required<string>();
 
   conf=()=> this.confS.getConfById(Number(this.id()));
+  // à voir 
 
 
 }
