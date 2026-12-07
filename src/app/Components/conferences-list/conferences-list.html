@@ -41,7 +41,8 @@
               class="btn" [ngClass]="{
                 'btn-available':conf.maxParticipants - conf.nbParticipants > 10, 
                 'btn-low': conf.maxParticipants - conf.nbParticipants <= 10 && conf.maxParticipants - conf.nbParticipants > 0, 
-                'btn-full': conf.maxParticipants - conf.nbParticipants === 0}">
+                'btn-full': conf.maxParticipants - conf.nbParticipants === 0}"
+                [routerLink]="['inscription', conf.id]">
               S'inscrire
             </button>
           </article>
@@ -55,5 +56,7 @@
 
   <app-conferencedetails [confdetail]="selectedConf"></app-conferencedetails>
 
+  <h2>Inscription à la conférence</h2>
+  <router-outlet></router-outlet>
 </section>
     

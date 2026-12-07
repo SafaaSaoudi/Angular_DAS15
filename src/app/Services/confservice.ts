@@ -50,4 +50,8 @@ export class Confservice {
     participate(c:Conference){
       //
     }
+
+    getConfById(id:number):Conference | null{
+      return this.conferences.find(c=>c.id==id) || null;
+    }
 }

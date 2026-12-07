@@ -1,0 +1,9 @@
+<h3>Id= {{ id() }}</h3>
+@if(conf()!== null) {
+  <h3>Conférence sélectionnée :</h3>
+  <p>Titre : {{ conf()?.title}}</p>
+  <p>Lieu : {{ conf()?.place}}</p>
+  <p>Nombre de participants : {{ conf()?.nbParticipants}}</p>
+  <p>Nombre maximum de participants : {{ conf()?.maxParticipants}}</p>
+}
+
