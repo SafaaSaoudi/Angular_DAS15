@@ -3,6 +3,10 @@
   <!-- @for : contrôle de flux natif pour parcourir le menu -->
   @for (item of listItems; track item.name) {
     <!-- [class.active] : class binding ; (click) : event binding -->
-    <a>{{ item.name }}</a>
+    <a 
+    [routerLink]="item.link">
+    {{ item.name }}</a>
+   
   }
 </nav>
+<!-- <a routerLink="profile">Profil</a> -->
